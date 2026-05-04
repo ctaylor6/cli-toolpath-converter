@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+# Generated toolpaths and validation artifacts
+*.txt
+*.csv
+*.report.json
+*.preview.svg
+
+# Local/system clutter
+.DS_Store
